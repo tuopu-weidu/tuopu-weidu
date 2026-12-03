@@ -4,4 +4,6 @@ I’m LUCA NEX. I work as a developer at a small software company focused on gam
 
 I’m building **typesub** and developing a game called *Whispers of the Abyss*.
 
+[![Bilibili 主页](https://img.shields.io/badge/Bilibili-FF6699?style=flat&logo=bilibili&logoColor=white)](https://space.bilibili.com/1768993108)
+
 [![GitHub Roast scorecard](https://ghfind.com/api/card/mini/tuopu-weidu?variant=radar&lang=en)](https://ghfind.com/u/tuopu-weidu?ref=badge)
